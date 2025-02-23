@@ -12,14 +12,14 @@ Control Characters for Apple II
 | 5    | ENQ     | Enquiry          | ␅                |
 | 6    | ACK     | Acknowledge      | ␆                |
 | 7    | BEL     | Bell             | ␇                |
-| 8    | BS      | Backspace        | ␈                |
+| 8    | BS      | Backspace        | ␈             < T  |
 | 9    | HT      | Horizontal Tab   | ␉                |
 | 10   | LF      | Line Feed        | ␊                |
 | 11   | VT      | Vertical Tab     | ␋                |
 | 12   | FF      | Form Feed        | ␌                |
 | 13   | CR      | Carriage Return  | ␍                |
-| 14   | SO      | Shift Out        | ␎                |
-| 15   | SI      | Shift In         | ␏                |
+| 14   | SO      | Shift Out        | ␎             < T |
+| 15   | SI      | Shift In         | ␏             < T |
 | 16   | DLE     | Data Link Escape | ␐                |
 | 17   | DC1     | Device Control 1 | ␑                |
 | 18   | DC2     | Device Control 2 | ␒                |
@@ -28,10 +28,10 @@ Control Characters for Apple II
 | 21   | NAK     | Negative Acknowledge | ␕            |
 | 22   | SYN     | Synchronous Idle | ␖                |
 | 23   | ETB     | End of Trans. Block | ␗             |
-| 24   | CAN     | Cancel           | ␘                |
+| 24   | CAN     | Cancel           | ␘             < T |
 | 25   | EM      | End of Medium    | ␙                |
 | 26   | SUB     | Substitute       | ␚                |
-| 27   | ESC     | Escape           | ␛                |
+| 27   | ESC     | Escape           | ␛             < T |
 | 28   | FS      | File Separator   | ␜                |
 | 29   | GS      | Group Separator  | ␝                |
 | 30   | RS      | Record Separator | ␞                |
