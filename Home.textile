@@ -7,4 +7,5 @@ Control Characters for Apple II
 | 0 | NUL | Null | ␀ |  |
 | 1 | SOH | Start of Header | ␁ |  |
 | 2 | STX | Start of Text | ␂ |  |
-| 3 | ETX | End of Text | ␄ |  |
+| 3 | ETX | End of Text | ␃ | `` |
+| 4 | EOT | End of Transmission | ␄ | `` |
